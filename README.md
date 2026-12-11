@@ -3,9 +3,9 @@
 
 # Hi, I'm Amirhossein 👋
 
-### Aspiring Network Engineer | Network Security | IT Infrastructure
+### Network Engineering | Network Security | IT Infrastructure | Technology
 
-Passionate about computer networking, network security, and IT infrastructure.
+Building, exploring, and understanding technology through continuous learning and practical projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amiwrsdti/)
 
@@ -13,60 +13,51 @@ Passionate about computer networking, network security, and IT infrastructure.
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🌐 Interested in Network Engineering, Network Security, and IT Infrastructure.
-- 📚 Completed my Network+ learning track.
-- 🎓 Currently studying CCNA.
-- 🧪 Practicing network design and configuration using Cisco Packet Tracer.
-- 💻 Also interested in Web Development.
-- 🎯 Focused on continuous learning and practical skill development.
+I am passionate about technology, with a strong interest in computer networks, network engineering, cybersecurity, and IT infrastructure.
 
-## 🖧 Networking Knowledge
+I enjoy exploring how technologies work, solving technical challenges, designing systems, and developing practical solutions.
 
-| Category | Technologies & Topics |
-|---|---|
-| Networking Fundamentals | OSI Model, TCP/IP, Ethernet |
-| Addressing | IPv4, IPv6, Subnetting |
-| Switching | VLAN, Trunking, STP, EtherChannel |
-| Routing | Static Routing, OSPF, EIGRP |
-| Network Services | DHCP, DNS, NAT |
-| Security | ACL, VPN, IPsec |
-| WAN | PPP, HDLC, Frame Relay |
-| Troubleshooting | Network Diagnostics |
+My interests extend across networking, infrastructure, software, and web technologies, with a focus on building reliable, secure, and efficient solutions.
 
-## 🛠️ Tools & Technologies
+I value continuous learning, problem-solving, technical creativity, and sharing knowledge through practical projects and documentation.
+
+## Areas of Interest
+
+- Network Engineering & Architecture
+- Network Security & Cybersecurity
+- IT Infrastructure & Systems
+- Routing & Switching
+- Enterprise Networking
+- Network Administration
+- Network Monitoring & Troubleshooting
+- Web Development
+- Software & Technology
+
+## Technologies & Tools
 
 <p>
-<img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Networking-00599C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </p>
 
-## 📂 Projects
+## Projects & Work
 
-- **Cisco Packet Tracer Labs:** Network topologies, configurations, and troubleshooting exercises.
-- **Network Documentation:** Technical notes and networking reference materials.
-- **Web Development:** Projects developed using HTML, CSS, and JavaScript.
+This GitHub profile is a collection of projects, experiments, technical documentation, and ideas across different areas of technology.
 
-## 🎯 Current Learning Goals
+## Connect With Me
 
-- Strengthening enterprise networking knowledge.
-- Building advanced Cisco Packet Tracer labs.
-- Improving network security skills.
-- Developing practical troubleshooting abilities.
-- Expanding knowledge of IT infrastructure.
-
-## 🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/amiwrsdti/
+- LinkedIn: [Amirhossein](https://www.linkedin.com/in/amiwrsdti/)
 
 ---
 
 <div align="center">
 
-**Always Learning. Always Building. Always Improving.**
+**Explore. Build. Learn. Innovate.**
 
 </div>
