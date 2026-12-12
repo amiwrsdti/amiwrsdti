@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👨‍💻 Network Engineering
 
-<!--
-**amiwrsdti/amiwrsdti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm a Network Engineer focused on **Cisco technologies, Network Infrastructure, and Network Security**.
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 **Networking:** Cisco, Network+, CCNA, Network Security
+- 💻 **Programming:** C#, Python, PHP, Front-End Development
+- 🖥️ **Computer Technology:** Hardware, Software, Troubleshooting & Repair & Assembly
+- 📱 **Mobile Repair:** Smartphone Hardware Repair & Diagnostics
+- 📹 **CCTV Systems:** IP Cameras, DVR & NVR
+- 📊 **Microsoft Office & Windows
+
+## 🧰 Tools & Platforms
+
+Cisco Packet Tracer · Cisco IOS · Visual Studio · VS Code
+Git · VmWare . Docker (Basic Knowledge)
